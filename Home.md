@@ -1,13 +1,20 @@
-# 2017 GSFC Python Bootcamp
+# GSFC Intermediate/Advanced Python Bootcamp 2017
 
-__Agenda:__
+#### Day 1 - Intermediate Python:
 
-* Day 1:
-  * 8:30 am - Arrive & Setup
-  * 9:00 am - [Introduction]()
-  * 9:20 am - [Lecture 1]()
-  * 10:20 am - 10:30 am __Break__
-  * 10:30 am - [Lecture 2]()
-  * 11:30am - 
-  
-* Day 2:
+* 09:00 am: Data Retrieval / Functions (__Jules__)
+* 10:20 am: __break__
+* 10:30 am: Data Manipulation / Intro to Object-Oriented Programming (__Jeremy__)
+* 12:00 pm: __lunch__
+* 01:00 pm: Data Analysis (__Jane__)
+* 02:30 pm: __break__
+* 02:40 pm: Data Visualization / Package Development (__Carlos__)
+
+#### Day 2 - Advanced Python:
+
+* 09:00 am: Parallelization / Machine Learning (__Brandon__)
+* 10:20 am: __break__
+* 10:30 am: Web / Version Control (__Brad__)
+* 12:00 pm: __lunch__
+* 01:00 pm: New Packages / Writing Python 2/3 Code (__Brent__)
+* 02:20 pm: __Final Remarks__
